@@ -1,0 +1,13 @@
+{
+    "name": "four-invent",
+    "version": "0.0.0",
+    "description": "Very simple app for very simple inventories",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "typecheck": "tsc"
+    },
+    "devDependencies": {
+        "typescript": "^6.0.3"
+    }
+}
