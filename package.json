@@ -5,9 +5,12 @@
     "private": true,
     "type": "module",
     "scripts": {
-        "typecheck": "tsc"
+        "typecheck": "tsc",
+        "format": "prettier --write .",
+        "format:check": "prettier --check ."
     },
     "devDependencies": {
+        "prettier": "^3.10.3",
         "typescript": "^6.0.3"
     }
 }

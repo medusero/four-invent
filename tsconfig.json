@@ -14,7 +14,7 @@
         "moduleDetection": "force",
         "exactOptionalPropertyTypes": true,
         "noUncheckedIndexedAccess": true,
-        "types": [],
+        "types": []
     },
-    "include": ["src/**/*.ts"],
+    "include": ["src/**/*.ts"]
 }
