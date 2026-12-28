@@ -5,12 +5,14 @@
     "private": true,
     "type": "module",
     "scripts": {
-        "typecheck": "tsc",
+        "test": "node --test 'test/**/*.test.ts'",
+        "typecheck": "tsc && tsc -p test",
         "format": "prettier --write .",
         "format:check": "prettier --check .",
         "lint": "eslint"
     },
     "devDependencies": {
+        "@types/node": "^24.19.5",
         "eslint": "^10.17.0",
         "prettier": "^3.10.3",
         "typescript": "^6.0.3",

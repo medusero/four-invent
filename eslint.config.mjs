@@ -24,4 +24,21 @@ export default defineConfig([
             ],
         },
     },
+    {
+        files: ["**/*.test.ts"],
+        rules: {
+            "@typescript-eslint/no-floating-promises": [
+                "error",
+                {
+                    allowForKnownSafeCalls: [
+                        {
+                            from: "package",
+                            name: ["suite", "test"],
+                            package: "node:test",
+                        },
+                    ],
+                },
+            ],
+        },
+    },
 ]);
