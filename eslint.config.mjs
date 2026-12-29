@@ -4,6 +4,9 @@ import tseslint from "typescript-eslint";
 export default defineConfig([
     ...tseslint.configs.strictTypeChecked,
     {
+        ignores: ["dist/"],
+    },
+    {
         languageOptions: {
             parserOptions: {
                 projectService: {
