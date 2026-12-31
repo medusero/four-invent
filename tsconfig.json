@@ -14,7 +14,9 @@
         "moduleDetection": "force",
         "exactOptionalPropertyTypes": true,
         "noUncheckedIndexedAccess": true,
-        "types": []
+        "types": [],
+        "jsx": "react-jsx",
+        "jsxImportSource": "preact"
     },
-    "include": ["src/**/*.ts"]
+    "include": ["src/**/*.ts", "src/**/*.tsx"]
 }
